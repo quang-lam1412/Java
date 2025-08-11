@@ -1,0 +1,5 @@
+C001|Diep           |Red            |  2.20|Vong bac kim
+C002|Vy             |Red            |  2.30|Vong bac kim
+D003|Binh           |Red            |  2.40|Vong bac kim
+D004|Nhung          |Red            |  2.50|Vong bac kim
+D005|Hiep           |Red            |  2.60|Vong bac kim
